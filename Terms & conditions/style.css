@@ -1,0 +1,261 @@
+@font-face { 
+    font-family: 'MRDIUMMedium'; 
+    src: url(C:\Users\www\Documents\GitHub\Site\site2\fonts); 
+    src: url('C:\Users\www\Documents\GitHub\Site\site2\fonts\medium') format('embedded-opentype'), 
+    url(fonts/medium/MEDIUMMedium.woff2) format('woff2'), 
+    url(fonts/medium/MEDIUMMedium.woff) format('woff'), 
+    url(fonts/medium/demo.html) format('html'), 
+    url(fonts/medium/stylesheet.css) format('css'); 
+    font-weight: normal; 
+    font-style: normal; 
+    font-display: swap; 
+} 
+    
+@font-face { 
+    font-family: 'Montserrat'; 
+    src: url(C:\Users\www\Documents\GitHub\Site\site2\fonts); 
+    src: url('C:\Users\www\Documents\GitHub\Site\site2\fonts\monserrat') format('embedded-opentype'), 
+    url(fonts/monserrat/Montserrat-Thin.woff2) format('woff2'),
+     url(fonts/monserrat/Montserrat-Thin.woff) format('woff'), 
+     url(fonts/monserrat/demo.html) format('html'), 
+     url(fonts/monserrat/stylesheet.css) format('css'); 
+     font-weight: normal; 
+     font-style: normal; 
+     font-display: swap; 
+    
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #111111;
+    color: #ffffff;
+    font-family: 'Montserrat';
+    padding: 60px 150px;
+}
+
+
+.header {
+    padding: 40px 20px;
+    text-align: center;
+    border-bottom: 2px solid #ffffff;
+    font-family: 'MRDIUMMedium'; 
+}
+
+.logo {
+    font-size: 64px;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+.header h1 {
+    font-size: 32px;
+    color:#bebebe;
+}
+
+.container {
+    max-width: 1920px;
+    margin: 0 auto;
+}
+
+.content {
+    padding: 0px;
+    margin: 150px 0;
+}
+
+.intro {
+    font-size: 18px;
+    margin-bottom: 30px;
+    color: #bebebe;
+    border-bottom: 1px solid #bebebe;
+    padding-bottom: 30px;
+}
+
+.section {
+    margin-bottom: 30px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #eee;
+}
+
+.section:last-child {
+    border-bottom: none;
+}
+
+h2 {
+    color: #0a0a0a;
+    font-size: 22px;
+    margin-bottom: 15px;
+    padding-left: 15px;
+    border-left: 4px solid #FF4400;
+    color: #ffffff;
+}
+
+p {
+    margin-bottom: 20px;
+    color: #bebebe;
+}
+
+ul {
+    margin-left: 30px;
+    margin-top: 10px;
+}
+
+li {
+    margin-bottom: 8px;
+    color: #ffffff;
+}
+
+.warning {
+    box-shadow: 0 0 10px #d33800;
+    padding: 25px;
+    margin: 30px 0;
+    border-radius: 10px;
+    color: #ffffff;
+}
+
+.warning h3 {
+    color: #FF4400;
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.contact-box {
+    padding: 25px;
+    border-radius: 8px;
+    text-align: center;
+    margin-top: 30px;
+    color: #ffffff;
+}
+
+.contact-box h3 {
+    color: #FF4400;
+    margin-bottom: 10px;
+    font-size: 20px;
+}
+
+.footer {
+    text-align: center;
+    margin-top: 0px;
+    color: #bebebe;
+}
+
+@media (max-width: 1024px) {
+
+    body {
+        padding: 50px 80px;
+    }
+
+    .logo {
+        font-size: 48px;
+    }
+
+    .header h1 {
+        font-size: 28px;
+    }
+
+    .content {
+        margin: 100px 0;
+    }
+
+    h2 {
+        font-size: 20px;
+    }
+}
+
+@media (max-width: 768px) {
+
+    body {
+        padding: 40px 40px;
+    }
+
+    .header {
+        padding: 30px 10px;
+    }
+
+    .logo {
+        font-size: 32px;
+        letter-spacing: 2px;
+    }
+
+    .header h1 {
+        font-size: 22px;
+    }
+
+    .content {
+        margin: 60px 0;
+    }
+
+    .intro {
+        font-size: 16px;
+        padding-bottom: 20px;
+    }
+
+    h2 {
+        font-size: 18px;
+    }
+
+    .warning,
+    .contact-box {
+        padding: 20px;
+    }
+}
+
+@media (max-width: 480px) {
+
+    body {
+        padding: 30px 20px;
+    }
+
+    .logo {
+        font-size: 24px;
+        letter-spacing: 1px;
+    }
+
+    .header h1 {
+        font-size: 20px;
+    }
+
+    .content {
+        margin: 40px 0;
+    }
+
+    .intro {
+        font-size: 14px;
+        padding-bottom: 15px;
+    }
+
+    h2 {
+        font-size: 16px;
+        padding-left: 10px;
+        border-left-width: 3px;
+    }
+
+    p,
+    li {
+        font-size: 14px;
+        line-height: 20px;
+    }
+
+    ul {
+        margin-left: 20px;
+    }
+
+    .warning,
+    .contact-box {
+        padding: 15px;
+        margin: 20px 0;
+    }
+
+    .warning h3,
+    .contact-box h3 {
+        font-size: 16px;
+    }
+
+    .footer {
+        font-size: 12px;
+    }
+}

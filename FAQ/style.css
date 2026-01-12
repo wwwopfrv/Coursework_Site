@@ -1,0 +1,148 @@
+@font-face { 
+    font-family: 'MRDIUMMedium'; 
+    src: url(C:\Users\www\Documents\GitHub\Site\site2\fonts); 
+    src: url('C:\Users\www\Documents\GitHub\Site\site2\fonts\medium') format('embedded-opentype'), 
+    url(fonts/medium/MEDIUMMedium.woff2) format('woff2'), 
+    url(fonts/medium/MEDIUMMedium.woff) format('woff'), 
+    url(fonts/medium/demo.html) format('html'), 
+    url(fonts/medium/stylesheet.css) format('css'); 
+    font-weight: normal; 
+    font-style: normal; 
+    font-display: swap; 
+} 
+    
+@font-face { 
+    font-family: 'Montserrat'; 
+    src: url(C:\Users\www\Documents\GitHub\Site\site2\fonts); 
+    src: url('C:\Users\www\Documents\GitHub\Site\site2\fonts\monserrat') format('embedded-opentype'), 
+    url(fonts/monserrat/Montserrat-Thin.woff2) format('woff2'),
+     url(fonts/monserrat/Montserrat-Thin.woff) format('woff'), 
+     url(fonts/monserrat/demo.html) format('html'), 
+     url(fonts/monserrat/stylesheet.css) format('css'); 
+     font-weight: normal; 
+     font-style: normal; 
+     font-display: swap; 
+    
+} 
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #111111;
+    font-family: 'Montserrat'; 
+    font-weight: bolder;
+}
+
+.page {
+    max-width: 1920px;
+    margin: 0 auto;
+    padding: 0 150px;  
+}
+
+.quick-links{
+    text-align: center;
+    color: #ffffff;
+}
+
+.quick-links h3{
+    margin-bottom: 20px;
+}
+
+
+.header {
+    padding: 60px 0;
+    border-bottom: 1px solid #111111;
+}
+
+.header h1 {
+    margin-top: 20px;
+    color: #ffffff;
+    font-weight: 400;
+    text-align: center;
+    font-family: 'MRDIUMMedium'; 
+
+}
+.content {
+    background-color: #111111;
+    padding: 0px;      
+    margin: 80px 0;
+}
+
+
+.faq-section h2 {
+    font-size: 24px;
+    margin-bottom: 30px;
+    color: #ffffff;
+    margin-top: 80px;
+}
+
+.faq-item {
+    border-bottom: 1px solid #ffffff;
+}
+
+.faq-question {
+    padding: 25px 0;
+    display: flex;
+    justify-content: space-between;
+    cursor: pointer;
+}
+
+.faq-question h3 {
+    font-size: 18px;
+    font-weight: 500;
+    color: #ffffff;
+}
+
+.faq-answer {
+    display: none;
+    padding-bottom: 25px;
+    color: #bebebe;
+}
+
+.toggle-icon{
+    color: #ffffff;
+}
+
+.contact-prompt{
+    color:#ffffff;
+    margin-top: 60px;
+}
+
+.contact-options{
+    margin-top: 30px;
+}
+
+.contact-option{
+    margin-top: 30px;
+}
+
+.contact-option p{
+    margin-top: 10px;
+}
+
+.footer {
+    text-align: center;
+    padding: 40px 0;
+    color: #bebebe;
+}
+
+@media (max-width: 1024px) {
+    .page {
+        padding: 0 40px;
+    }
+}
+
+@media (max-width: 600px) {
+    .page {
+        padding: 0 20px;
+    }
+
+    .content {
+        padding: 30px;
+    }
+}

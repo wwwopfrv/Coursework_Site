@@ -1,0 +1,350 @@
+@font-face { 
+    font-family: 'MRDIUMMedium'; 
+    src: url(C:\Users\www\Documents\GitHub\Site\site2\fonts); 
+    src: url('C:\Users\www\Documents\GitHub\Site\site2\fonts\medium') format('embedded-opentype'), 
+    url(fonts/medium/MEDIUMMedium.woff2) format('woff2'), 
+    url(fonts/medium/MEDIUMMedium.woff) format('woff'), 
+    url(fonts/medium/demo.html) format('html'), 
+    url(fonts/medium/stylesheet.css) format('css'); 
+    font-weight: normal; 
+    font-style: normal; 
+    font-display: swap; 
+} 
+    
+@font-face { 
+    font-family: 'Montserrat'; 
+    src: url(C:\Users\www\Documents\GitHub\Site\site2\fonts); 
+    src: url('C:\Users\www\Documents\GitHub\Site\site2\fonts\monserrat') format('embedded-opentype'), 
+    url(fonts/monserrat/Montserrat-Thin.woff2) format('woff2'),
+     url(fonts/monserrat/Montserrat-Thin.woff) format('woff'), 
+     url(fonts/monserrat/demo.html) format('html'), 
+     url(fonts/monserrat/stylesheet.css) format('css'); 
+     font-weight: normal; 
+     font-style: normal; 
+     font-display: swap; 
+    
+}
+
+
+header{
+    text-align: center;
+}
+
+header h1{
+    font-family: 'MRDIUMMedium';
+
+}
+
+body {
+    background-color: #111111;
+    color: #fff;
+    font-family: 'Montserrat';
+    padding: 100px 150px;
+}
+
+.section-header h2{
+    margin-bottom: 20px;
+}
+
+
+.pricing-section {
+    margin-bottom: 40px;
+    padding: 0px;
+    margin-top: 150px;
+}
+
+.pricing-title {
+    font-size: 28px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin: 0;
+    text-align: center;
+    font-family: 'MRDIUMMedium'; 
+
+}
+
+.pricing-note {
+    font-size: 14px;
+    color: #ccc;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.horizontal-pricing {
+    margin: 30px 0;
+}
+
+.price-row {
+    display: flex;
+    align-items: center;
+    padding: 15px 0;
+    border-bottom: 1px solid #bebebe;
+}
+
+.price-row:last-child {
+    border-bottom: none;
+}
+
+.price-service {
+    flex: 1;
+    font-size: 16px;
+    color: #bebebe;
+}
+
+.price-separator {
+    flex-grow: 1;
+    height: 1px;
+    margin: 0 20px;
+}
+
+.price-amount {
+    font-size: 18px;
+    font-weight: bold;
+    color: #bebebe;
+    min-width: 80px;
+    text-align: right;
+}
+
+.pricing-footer {
+    margin-top: 20px;
+    padding-top: 15px;
+    border-top: 1px solid #333;
+    text-align: center;
+    font-size: 14px;
+    color: #ccc;
+}
+
+.additional-services {
+    margin-bottom: 40px;
+}
+
+.services-title {
+    font-size: 28px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin: 0;
+}
+
+.services-subtitle {
+    font-size: 14px;
+    color: #ccc;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.booking-info-section {
+    margin-bottom: 40px;
+}
+
+.booking-title {
+    font-size: 28px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin: 0;
+}
+
+.horizontal-booking {
+    margin-top: 30px;
+}
+
+.booking-section {
+    margin-bottom: 30px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #bebebe;
+}
+
+.booking-section:last-child {
+    border-bottom: none;
+    margin-bottom: 0;
+}
+
+.booking-subtitle {
+    font-size: 20px;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #bebebe;
+}
+
+.booking-row {
+    display: flex;
+    align-items: center;
+    margin-bottom: 12px;
+}
+
+.booking-type {
+    flex: 1;
+    font-size: 14px;
+    color: #ccc;
+}
+
+.booking-separator {
+    flex-grow: 1;
+    height: 1px;
+    background-color: #bebebe;
+    margin: 0 15px;
+}
+
+.booking-amount {
+    font-size: 16px;
+    color: #fff;
+    font-weight: bold;
+    min-width: 100px;
+    text-align: right;
+}
+
+.policy-row {
+    display: flex;
+    align-items: flex-start;
+    margin-bottom: 10px;
+}
+
+.policy-dot {
+    font-size: 20px;
+    margin-right: 10px;
+    color: #bebebe;
+}
+
+.policy-text {
+    flex: 1;
+    font-size: 14px;
+    color: #bebebe;
+    line-height: 20px;
+}
+
+.payment-row {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 15px;
+    flex-wrap: wrap;
+}
+
+.payment-method {
+    padding: 5px 15px;
+    border: 1px solid #bebebe;
+    font-size: 14px;
+    color: #ccc;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.payment-note {
+    margin-top: 20px;
+    font-size: 12px;
+    color: #999;
+    line-height: 18px;
+}
+
+footer{
+    text-align: center;
+}
+
+
+@media (max-width: 1024px) {
+
+    body {
+        padding: 80px 80px;
+    }
+
+    .pricing-title,
+    .services-title,
+    .booking-title {
+        font-size: 26px;
+    }
+
+    .price-amount {
+        font-size: 17px;
+        min-width: 80px;
+    }
+
+    .booking-amount {
+        min-width: 90px;
+    }
+}
+
+@media (max-width: 768px) {
+
+    body {
+        padding: 60px 40px;
+    }
+
+    .pricing-section,
+    .additional-services,
+    .booking-info-section {
+        padding: 20px;
+    }
+
+    .pricing-title,
+    .services-title,
+    .booking-title {
+        font-size: 22px;
+        text-align: center;
+    }
+
+    .price-service {
+        font-size: 14px;
+    }
+
+    .price-amount {
+        font-size: 15px;
+        min-width: 70px;
+    }
+
+    .booking-subtitle {
+        font-size: 18px;
+        text-align: center;
+    }
+
+    .payment-method {
+        font-size: 12px;
+        padding: 4px 10px;
+    }
+}
+
+@media (max-width: 480px) {
+
+    body {
+        padding: 40px 20px;
+    }
+
+    .pricing-title,
+    .services-title,
+    .booking-title {
+        font-size: 20px;
+    }
+
+    .price-row,
+    .booking-row {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 6px;
+        padding: 12px 0;
+    }
+
+    .price-separator,
+    .booking-separator {
+        display: none;
+    }
+
+    .price-amount,
+    .booking-amount {
+        font-size: 14px;
+        text-align: left;
+        min-width: auto;
+    }
+
+    .policy-text {
+        font-size: 13px;
+        line-height: 18px;
+    }
+
+    .payment-row {
+        justify-content: center;
+    }
+
+    footer {
+        margin-top: 40px;
+        font-size: 12px;
+    }
+}

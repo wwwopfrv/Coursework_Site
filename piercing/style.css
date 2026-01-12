@@ -1,0 +1,260 @@
+@font-face {
+    font-family: 'MRDIUMMedium';
+    src: url(C:\Users\www\Documents\GitHub\Site\site2\fonts);
+    src: url('C:\Users\www\Documents\GitHub\Site\site2\fonts\medium') format('embedded-opentype'),
+        url(fonts/medium/MEDIUMMedium.woff2) format('woff2'),
+        url(fonts/medium/MEDIUMMedium.woff) format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Montserrat';
+    src: url(C:\Users\www\Documents\GitHub\Site\site2\fonts);
+    src: url('C:\Users\www\Documents\GitHub\Site\site2\fonts\monserrat') format('embedded-opentype'),
+        url(fonts/monserrat/Montserrat-Thin.woff2) format('woff2'),
+        url(fonts/monserrat/Montserrat-Thin.woff) format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    overflow-x: hidden;
+}
+
+body {
+    font-family: 'MRDIUMMedium';
+    line-height: 35px;
+    color: #f5f5f5; /* чуть светлее, чтобы отличалось */
+    background-color: #1a1a1a; /* немного более холодный фон */
+    max-width: 1920px;
+    margin: 0 auto;
+    padding: 160px 20px;
+}
+
+.works-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+    margin: 30px auto;
+    max-width: 1200px;
+    justify-items: center;
+}
+
+.work-card {
+    border: 1px solid #f5f5f5;
+    padding: 0;
+    background-color: #1a1a1a;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    color: #fff;
+    text-align: center;
+    width: 100%;
+}
+
+.work-card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 30px rgba(245, 245, 245, 0.3); /* тень на hover */
+}
+
+.work-photo {
+    width: 100%;
+    height: 250px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-bottom: 1px solid #f5f5f5;
+    overflow: hidden; /* чтобы изображение не вылазило */
+}
+
+.work-photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+.work-card:hover .work-photo img {
+    transform: scale(1.05); /* масштаб изображения на hover */
+}
+
+.work-info {
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+    align-items: center;
+    text-align: center;
+}
+
+.work-name {
+    font-size: 25px;
+    margin-bottom: 10px;
+    letter-spacing: 1px;
+    text-align: center;
+    text-transform: uppercase;
+}
+
+.work-description {
+    font-size: 14px;
+    color: #f5f5f5;
+    line-height: 20px;
+    margin-top: 10px;
+    flex-grow: 1;
+    text-align: center;
+}
+
+.work-date {
+    font-size: 14px;
+    margin-bottom: 15px;
+    padding: 5px 0;
+    border-top: 1px solid #f5f5f5;
+    border-bottom: 1px solid #f5f5f5;
+    width: 100%;
+    text-align: center;
+}
+
+.header {
+    text-align: center;
+    padding: 100px 0;
+    margin-bottom: 40px;
+}
+
+.header h1 {
+    font-size: 48px;
+    letter-spacing: 3px;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    font-size: 18px;
+    color: #ccc;
+    margin-bottom: 30px;
+}
+
+.navigation {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 20px;
+}
+
+.nav-link {
+    text-decoration: none;
+    color: #f5f5f5;
+    font-weight: 600;
+    font-size: 16px;
+    text-transform: uppercase;
+    padding: 10px 100px;
+    border: 1px solid #f5f5f5;
+    transition: all 0.3s ease;
+    background-color: #1a1a1a;
+}
+
+.nav-link:hover {
+    background-color: #f5f5f5;
+    color: #000000;
+    transform: scale(1.05);
+}
+
+.category-container {
+    margin-bottom: 60px;
+}
+
+.category-title {
+    font-size: 36px;
+    text-align: center;
+    margin-bottom: 30px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    border-bottom: 2px solid #f5f5f5;
+    padding-bottom: 15px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.footer {
+    text-align: center;
+    padding: 30px 0;
+    margin-top: 40px;
+    font-size: 14px;
+    color: #bebebe;
+    font-family: 'Montserrat';
+    font-weight: 500;
+}
+
+/* --- Адаптивка --- */
+@media (max-width: 1024px) {
+    .works-grid {
+        grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+        gap: 20px;
+        max-width: 900px;
+    }
+}
+
+@media (max-width: 768px) {
+    .works-grid {
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+        gap: 15px;
+        max-width: 600px;
+    }
+
+    .header h1 {
+        font-size: 36px;
+    }
+
+    .nav-link {
+        padding: 8px 15px;
+        font-size: 14px;
+    }
+
+    .category-title {
+        font-size: 28px;
+    }
+
+    .work-name {
+        font-size: 18px;
+    }
+}
+
+@media (max-width: 480px) {
+    .works-grid {
+        grid-template-columns: 1fr; /* все в один столбец */
+        gap: 10px;
+        max-width: 100%;
+    }
+
+    body {
+        padding: 15px;
+    }
+
+    .header {
+        padding: 40px 0;
+    }
+
+    .header h1 {
+        font-size: 28px;
+    }
+
+    .work-photo {
+        height: 200px;
+    }
+
+    .work-name {
+        font-size: 16px;
+    }
+
+    .category-title {
+        font-size: 24px;
+    }
+}

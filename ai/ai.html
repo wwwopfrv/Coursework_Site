@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Sketch Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="main-area">
+            <div class="result-section">
+                <div class="result-label">Result</div>
+                <div class="canvas-area"></div>
+            </div>
+            
+            <div class="previous-section">
+                <div class="result-label">Previous Result</div>
+                <div class="canvas-area previous-canvas"></div>
+            </div>
+        </div>
+        
+        <div class="control-area">
+            <div class="control-content" id="control-content-1" style="display: block;">
+                <div class="control-label">Tattoo Placement</div>
+                <div class="dropdown-selector">
+                    <div class="dropdown-header" onclick="toggleDropdown(1)">
+                        <span class="dropdown-placeholder">Select placement</span>
+                        <span class="dropdown-arrow">▼</span>
+                    </div>
+                    <div class="dropdown-list" id="dropdown-1">
+                        <div class="dropdown-item" onclick="selectOption(1, 'Arm')">Arm</div>
+                        <div class="dropdown-item" onclick="selectOption(1, 'Back')">Back</div>
+                        <div class="dropdown-item" onclick="selectOption(1, 'Leg')">Leg</div>
+                        <div class="dropdown-item" onclick="selectOption(1, 'Chest')">Chest</div>
+                        <div class="dropdown-item" onclick="selectOption(1, 'Neck')">Neck</div>
+                        <div class="dropdown-item" onclick="selectOption(1, 'Shoulder')">Shoulder</div>
+                        <div class="dropdown-item" onclick="selectOption(1, 'Wrist')">Wrist</div>
+                        <div class="dropdown-item" onclick="selectOption(1, 'Ankle')">Ankle</div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="control-content" id="control-content-2" style="display: none;">
+                <div class="control-label">Tattoo Size</div>
+                <div class="size-controls">
+                    <div class="size-input">
+                        <label>Width (cm)</label>
+                        <input type="number" value="10" min="1" max="50" class="size-input-field">
+                    </div>
+                    <div class="size-input">
+                        <label>Height (cm)</label>
+                        <input type="number" value="15" min="1" max="50" class="size-input-field">
+                    </div>
+                </div>
+            </div>
+            
+            <div class="control-content" id="control-content-3" style="display: none;">
+                <div class="control-label">Tattoo Style</div>
+                <div class="dropdown-selector">
+                    <div class="dropdown-header" onclick="toggleDropdown(3)">
+                        <span class="dropdown-placeholder">Select style</span>
+                        <span class="dropdown-arrow">▼</span>
+                    </div>
+                    <div class="dropdown-list" id="dropdown-3">
+                        <div class="dropdown-item" onclick="selectOption(3, 'Old School')">Old School</div>
+                        <div class="dropdown-item" onclick="selectOption(3, 'Minimalism')">Minimalism</div>
+                        <div class="dropdown-item" onclick="selectOption(3, 'Graphic')">Graphic</div>
+                        <div class="dropdown-item" onclick="selectOption(3, 'Tribal')">Tribal</div>
+                        <div class="dropdown-item" onclick="selectOption(3, 'Watercolor')">Watercolor</div>
+                        <div class="dropdown-item" onclick="selectOption(3, 'Realism')">Realism</div>
+                        <div class="dropdown-item" onclick="selectOption(3, 'Japanese')">Japanese</div>
+                        <div class="dropdown-item" onclick="selectOption(3, 'Celtic')">Celtic</div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="control-content" id="control-content-4" style="display: none;">
+                <div class="control-label">Tattoo Color</div>
+                <div class="dropdown-selector">
+                    <div class="dropdown-header" onclick="toggleDropdown(4)">
+                        <span class="dropdown-placeholder">Select color</span>
+                        <span class="dropdown-arrow">▼</span>
+                    </div>
+                    <div class="dropdown-list" id="dropdown-4">
+                        <div class="dropdown-item color-option" onclick="selectOption(4, 'Black')">
+                            <span class="color-dot black-dot"></span>
+                            Black
+                        </div>
+                        <div class="dropdown-item color-option" onclick="selectOption(4, 'Grey')">
+                            <span class="color-dot grey-dot"></span>
+                            Grey
+                        </div>
+                        <div class="dropdown-item color-option" onclick="selectOption(4, 'Colorful')">
+                            <span class="color-dot color-dot-multi"></span>
+                            Colorful
+                        </div>
+                        <div class="dropdown-item color-option" onclick="selectOption(4, 'Red')">
+                            <span class="color-dot red-dot"></span>
+                            Red
+                        </div>
+                        <div class="dropdown-item color-option" onclick="selectOption(4, 'Blue')">
+                            <span class="color-dot blue-dot"></span>
+                            Blue
+                        </div>
+                        <div class="dropdown-item color-option" onclick="selectOption(4, 'Green')">
+                            <span class="color-dot green-dot"></span>
+                            Green
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="control-content" id="control-content-5" style="display: none;">
+                <div class="control-label">Gender</div>
+                <div class="dropdown-selector">
+                    <div class="dropdown-header" onclick="toggleDropdown(5)">
+                        <span class="dropdown-placeholder">Select gender</span>
+                        <span class="dropdown-arrow">▼</span>
+                    </div>
+                    <div class="dropdown-list" id="dropdown-5">
+                        <div class="dropdown-item" onclick="selectOption(5, 'Male')">Male</div>
+                        <div class="dropdown-item" onclick="selectOption(5, 'Female')">Female</div>
+                        <div class="dropdown-item" onclick="selectOption(5, 'Not specified')">Not specified</div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="control-content" id="control-content-6" style="display: none;">
+                <div class="control-label">Tattoo Description</div>
+                
+                <div class="description-area">
+                    <div class="description-label">Describe desired tattoo:</div>
+                    <textarea class="description-input" placeholder="For example: wolf with moon, geometric lines, Latin inscription..." rows="4"></textarea>
+                    <div class="description-hint">Describe details, symbols, elements you want to see in the tattoo</div>
+                </div>
+                
+                <div class="captcha-area">
+                    <div class="captcha-checkbox" onclick="toggleCheckbox()">
+                        <div class="checkbox" id="captcha-checkbox"></div>
+                        <div class="checkbox-label">I'm not a robot</div>
+                    </div>
+                    <div class="captcha-hint">Check the box to confirm</div>
+                </div>
+            </div>
+            
+            <div class="number-buttons">
+                <div class="number-btn active" data-target="1">1</div>
+                <div class="number-btn" data-target="2">2</div>
+                <div class="number-btn" data-target="3">3</div>
+                <div class="number-btn" data-target="4">4</div>
+                <div class="number-btn" data-target="5">5</div>
+                <div class="number-btn" data-target="6">6</div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        let activeDropdown = null;
+        
+        function toggleDropdown(dropdownId) {
+            const dropdown = document.getElementById(`dropdown-${dropdownId}`);
+            
+            if (activeDropdown && activeDropdown !== dropdown) {
+                activeDropdown.style.display = 'none';
+            }
+            
+            if (dropdown.style.display === 'block') {
+                dropdown.style.display = 'none';
+                activeDropdown = null;
+            } else {
+                dropdown.style.display = 'block';
+                activeDropdown = dropdown;
+            }
+        }
+        
+        function selectOption(contentId, value) {
+            const placeholder = document.querySelector(`#control-content-${contentId} .dropdown-placeholder`);
+            placeholder.textContent = value;
+            
+            if (activeDropdown) {
+                activeDropdown.style.display = 'none';
+                activeDropdown = null;
+            }
+        }
+        
+        function toggleCheckbox() {
+            const checkbox = document.getElementById('captcha-checkbox');
+            checkbox.classList.toggle('checked');
+        }
+        
+        document.querySelectorAll('.number-btn').forEach(btn => {
+            btn.addEventListener('click', function() {
+                const target = this.getAttribute('data-target');
+                
+                document.querySelectorAll('.number-btn').forEach(b => {
+                    b.classList.remove('active');
+                });
+                this.classList.add('active');
+                
+                document.querySelectorAll('.control-content').forEach(content => {
+                    content.style.display = 'none';
+                });
+                
+                document.getElementById(`control-content-${target}`).style.display = 'block';
+                
+                if (activeDropdown) {
+                    activeDropdown.style.display = 'none';
+                    activeDropdown = null;
+                }
+            });
+        });
+        
+        document.addEventListener('click', function(event) {
+            if (!event.target.closest('.dropdown-selector') && activeDropdown) {
+                activeDropdown.style.display = 'none';
+                activeDropdown = null;
+            }
+        });
+    </script>
+</body>
+</html>

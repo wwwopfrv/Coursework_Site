@@ -1,0 +1,242 @@
+@font-face { 
+    font-family: 'MRDIUMMedium'; 
+    src: url(C:\Users\www\Documents\GitHub\Site\site2\fonts); 
+    src: url('C:\Users\www\Documents\GitHub\Site\site2\fonts\medium') format('embedded-opentype'), 
+    url(fonts/medium/MEDIUMMedium.woff2) format('woff2'), 
+    url(fonts/medium/MEDIUMMedium.woff) format('woff'), 
+    url(fonts/medium/demo.html) format('html'), 
+    url(fonts/medium/stylesheet.css) format('css'); 
+    font-weight: normal; 
+    font-style: normal; 
+    font-display: swap; 
+} 
+    
+@font-face { 
+    font-family: 'Montserrat'; 
+    src: url(C:\Users\www\Documents\GitHub\Site\site2\fonts); 
+    src: url('C:\Users\www\Documents\GitHub\Site\site2\fonts\monserrat') format('embedded-opentype'), 
+    url(fonts/monserrat/Montserrat-Thin.woff2) format('woff2'),
+     url(fonts/monserrat/Montserrat-Thin.woff) format('woff'), 
+     url(fonts/monserrat/demo.html) format('html'), 
+     url(fonts/monserrat/stylesheet.css) format('css'); 
+     font-weight: normal; 
+     font-style: normal; 
+     font-display: swap; 
+    
+}
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Monserrat';
+    background-color: #111111;
+    color: #ffffff;
+    line-height: 1.5;
+    padding: 0px;
+    font-family: 'Montserrat'; 
+}
+
+.container {
+    max-width: 1920px;
+    margin: 0 auto;
+    padding: 60px 150px;
+    justify-content: center;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 40px;
+    padding-bottom: 20px;
+    border-bottom: 2px solid #ffffff;
+}
+
+h1 {
+    font-size: 64px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+    font-family: 'MRDIUMMedium'; 
+
+}
+
+.subtitle {
+    font-size: 16px; 
+    color: #cccccc;
+}
+
+.font-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+    gap: 20px;
+    margin-bottom: 40px;
+}
+
+.font-item {
+    border: 1px solid #ffffff;
+    padding: 20px;
+    background-color: #111111;
+    transition: all 0.3s;
+    width: 380px;
+}
+
+.font-item:hover {
+    background-color: #111111;
+    transform: scale(1.05); 
+}
+
+.font-preview {
+    font-size: 28px;
+    min-height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 10px;
+    padding: 10px;
+    border: 1px solid #ffffff;
+    background-color: #111111;
+    color: #ffffff;
+}
+
+.font-name {
+    font-size: 14px;
+    text-align: center;
+    color: #cccccc;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.view-more-container {
+    text-align: center;
+    margin: 40px 0;
+    padding: 30px;
+}
+
+.view-more-btn {
+    display: inline-block;
+    padding: 9px 90px;
+    background-color: #ffffff;
+    color: #000000;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    border: 1px solid #ffffff;
+    transition: all 0.3s;
+    font-family: 'MRDIUMMedium'; 
+}
+
+.view-more-btn:hover {
+    background-color: #111111;
+    color: #ffffff;
+    transform: scale(1.05); 
+}
+
+.note {
+    margin-top: 15px;
+    font-size: 14px;
+    color: #999999;
+}
+
+footer {
+    text-align: center;
+    margin-top: 40px;
+    padding-top: 20px;
+    font-size: 14px;
+    color: #bebebe;
+}
+
+@media (max-width: 1024px) {
+
+    .container {
+        padding: 50px 80px;
+    }
+
+    h1 {
+        font-size: 48px;
+    }
+
+    .font-grid {
+        grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    }
+
+    .font-item {
+        width: 100%;
+    }
+
+    .font-preview {
+        font-size: 24px;
+    }
+
+    .view-more-btn {
+        padding: 10px 60px;
+    }
+}
+
+@media (max-width: 768px) {
+
+    .container {
+        padding: 40px 40px;
+    }
+
+    h1 {
+        font-size: 36px;
+    }
+
+    .subtitle {
+        font-size: 14px;
+    }
+
+    .font-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .font-item {
+        width: 100%;
+    }
+
+    .font-preview {
+        font-size: 22px;
+    }
+
+    .view-more-btn {
+        padding: 10px 40px;
+        font-size: 14px;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .container {
+        padding: 30px 20px;
+    }
+
+    h1 {
+        font-size: 28px;
+        letter-spacing: 1px;
+    }
+
+    .subtitle {
+        font-size: 13px;
+    }
+
+    .font-preview {
+        font-size: 20px;
+        min-height: 60px;
+    }
+
+    .view-more-btn {
+        width: 100%;
+        padding: 12px 0;
+    }
+
+    footer {
+        font-size: 12px;
+    }
+}

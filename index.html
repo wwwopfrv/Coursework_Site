@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>noir-tattoo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <img src="img/asian.png" alt="" class="asian-bg">
+        
+        <nav class="nav-container">
+            <img src="img/noirlogo.svg" alt="logo" class="logo">
+            <div class="links">
+                <a href="#about-us-section">about us</a>
+                <a href="#works-section">works</a>
+                <a href="#reviews">reviews</a>
+                <a href="#contact-us">cоntacts</a>
+            </div>
+            <button class="booking-btn" onclick="window.location.href='booking-pg/booking.html'">booking</button>
+
+
+            <div class="burger" id="burger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <div class="mobile-menu" id="mobileMenu">
+                <a href="#about-us-section">about us</a>
+                <a href="#works-section">works</a>
+                <a href="#reviews">reviews</a>
+                <a href="#contact-us">contacts</a>
+            </div>
+
+            <script>
+                const burger = document.getElementById('burger');
+                const mobileMenu = document.getElementById('mobileMenu');
+
+                burger.addEventListener('click', () => {
+                mobileMenu.classList.toggle('active');
+                });
+            </script>
+        </nav>
+
+        <div class="header-text">
+            <h1>noir tattoo</h1>
+            <p>Wear your story in ink.</p>
+        </div>
+    </header>
+
+
+
+
+
+
+    
+    <section id="about-us-section">
+        <div class="about-us-content">
+            <h1 class="about">ABOUT US</h1>
+            <div class="stats-container">
+                <div class="raboti">
+                    <div class="container3">
+                        <p class="y">+10</p>
+                        <p class="opit">YEARS of experience</p>
+                    </div>
+                </div>
+                <div class="h-works">
+                    <div class="container4">
+                        <p class="how">+300</p>
+                        <p class="about-text">WORKS</p>
+                    </div>
+                </div>
+                <div class="projects">
+                    <div class="container5">
+                        <p class="h-projects">+50</p>
+                        <p class="big-projects">BIG PROJECTS</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section id="works-section">
+        <div class="works-section">
+            <div class="works-image-container">
+                <img src="img/atatatat.jpg" alt="Our works background" class="works-background-img">
+                <div class="works-content-overlay">
+                    <div class="section-container-works">
+                        <p class="works-text" name="#works">our works</p>
+                        <div class="works-menu">
+                            <li class="works-tattoos"><a href="tattoos/tattoos.html">tattoos</a></li>
+                            <li class="works-piercing"><a href="piercing/piercing.html">piercing</a></li>
+                            <li class="works-permanent"><a href="permanent/permanent.html">permanent makeup</a></li>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+
+
+
+
+
+<section id="reviews" class="reviews-section">
+    <div class="section-container-reviews">
+
+        <h2 class="reviews-text">REVIEWS</h2>
+
+        <div class="reviews-container">
+
+            <!-- отзыв 1 -->
+            <div class="review-card">
+                <div class="review-header">
+                    <img src="img/avatar1.jpg" alt="Alex Novikov">
+                    <div class="review-info">
+                        <h3>Alex Novikov</h3>
+                        <p class="stars">★★★★★</p>
+                    </div>
+                </div>
+                <p class="review-text">
+                    Amazing experience from start to finish. The artist was very attentive,
+                    helped refine the sketch, and the final tattoo exceeded all my expectations.
+                    Clean studio, great atmosphere, and professional approach.
+                </p>
+            </div>
+
+            <!-- снова отзыв 2 -->
+            <div class="review-card">
+                <div class="review-header">
+                    <img src="img/avatar2.jpg" alt="Anna Vorobiova">
+                    <div class="review-info">
+                        <h3>Anna Vorobiova</h3>
+                        <p class="stars">★★★★★</p>
+                    </div>
+                </div>
+                <p class="review-text">
+                    I felt completely comfortable during the entire session.
+                    The artist explained every step and paid great attention to detail.
+                    I’m extremely happy with the result and would definitely come back again.
+                </p>
+            </div>
+
+            <!-- апять отзыв 3 -->
+            <div class="review-card">
+                <div class="review-header">
+                    <img src="img/avatar3.jpg" alt="Michael Smirnov">
+                    <div class="review-info">
+                        <h3>Michael Smirnov</h3>
+                        <p class="stars">★★★★★</p>
+                    </div>
+                </div>
+                <p class="review-text">
+                    Professional team and outstanding quality. The studio is clean,
+                    stylish, and welcoming. I’m very happy with the result.
+                </p>
+            </div>
+
+        </div>
+
+        <div class="reviews-btn-wrapper">
+            <button class="leave-review-btn"onclick="window.location.href='review/review.html'">Leave a review</button>
+        </div>
+
+    </div>
+</section>
+    
+
+
+
+    <section id="contact-us">
+        <div class="section-container-socials">
+            <div class="contact">
+                <p class="contact-us-text">contact us</p>
+            </div>
+            
+            <div class="contact-container">
+                
+                <div class="contact-form-container">
+                    <form class="contact-form">
+                        <div class="form-section">
+                            <h3 class="form-title">BY PHONE</h3>
+                            <div class="form-group">
+                                <input type="text" placeholder="Name" class="form-input" required>
+                                <input type="tel" placeholder="Phone number" class="form-input" required>
+                            </div>
+                            <button type="submit" class="submit-btn">SEND</button>
+                        </div>
+                        
+                        <div class="form-section">
+                            <h3 class="form-title">BY EMAIL</h3>
+                            <div class="form-group">
+                                <input type="text" placeholder="Name" class="form-input" required>
+                                <input type="email" placeholder="Email" class="form-input" required>
+                            </div>
+                            <button type="submit" class="submit-btn">SEND</button>
+                        </div>
+                        
+                        <div class="agreement-section">
+                            <label class="checkbox-container">
+                                <input type="checkbox" required>
+                                <span class="agreement-text">I agree to the processing of personal data</span>
+                            </label>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+</body>
+
+
+
+
+
+
+
+
+
+<footer>
+    <div class="footer-container">
+        <div class="footer-main-content">
+            <div class="footer-brand">
+                <h2>noir tattoo</h2>
+                <p>Wear your art.</p>
+                <div class="social-icons">
+                    <img src="img/insta.svg" alt="Instagram" />
+                    <img src="img/tg.svg" alt="Telegram" />
+                    <img src="img/Youtube.svg" alt="Youtube" />
+                    <img src="img/position.svg" alt="Location" />
+                </div>
+            </div>
+
+            <div class="footer-grid">
+                <div class="footer-column">
+                    <h4>Tattoo Ideas</h4>
+                    <ul>
+                        <li><a href="fonts-online/fonts-online.html">Tattoo Fonts Online</a></li>
+                        <li><a href="ai/ai.html">AI Sketches</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-column">
+                    <h4>About Us</h4>
+                    <ul>
+                        <li><a href="https://maps.app.goo.gl/g1G3gbMKTSrWPKU59">Tattoo Studio</a></li>
+                        <li><a href="booking-pg/booking.html">Contact us</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-column">
+                    <h4>For Clients</h4> 
+                    <ul>
+                        <li><a href="price list/payment.html">Prices</a></li>
+                        <li><a href="FAQ/faq.html">FAQ</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-column">
+                    <h4>Legal</h4>
+                    <ul>
+                        <li><a href="Terms & conditions/termsandconditions.html">Terms & conditions</a></li>
+                        <li><a href="Privacy Policy/Privacypolicy.html">Privacy Policy</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-column">
+                    <h4>Blog</h4>
+                    <ul>
+                        <li><a href="tattoos/tattoos.html">Tattoos</a></li>
+                        <li><a href="piercing/piercing.html">Piercing</a></li>
+                        <li><a href="permanent/permanent.html">Permanent</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-column">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="price list/payment.html">Price list</a></li>
+                        <li><a href="booking-pg/booking.html">booking</a></li>
+                        <li><a href="review/review.html">Leave a Review</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-column">
+                    <h4>Catalog</h4>
+                    <ul>
+                        <li><a href="masters-catalog/masterscatalog.html">Masters Catalog</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</footer>
+
+</html>
+
+
+
