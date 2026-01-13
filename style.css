@@ -639,87 +639,80 @@ footer {
 }
 
 
-/* Адаптив для экранов <= 1024px */
 @media (max-width: 1024px) {
 
-    /* Навигация */
     .links {
-        display: none; /* обычная навигация скрыта */
+        display: none; 
     }
 
     .burger {
-        display: flex; /* показываем бургер */
+        display: flex; 
         top: 20px;
         right: 20px;
     }
 
     .booking-btn {
-        display: none; /* скрываем кнопку букинга */
+        display: none; 
     }
 
-    /* Логотип */
     .logo {
-        width: 50px; /* меньше логотип */
+        width: 50px; 
         height: auto;
         position: absolute;
         top: 20px;
         left: 20px;
     }
 
-    /* Хедер текст */
     .header-text {
         position: absolute;
-        top: 20px;        /* сверху */
-        left: 50%;        /* центрируем по горизонтали */
+        top: 20px;       
+        left: 50%;       
         transform: translateX(-50%);
         text-align: center;
         z-index: 2;
     }
 
     .header-text h1 {
-        font-size: 48px;   /* меньше шрифт */
+        font-size: 48px;   
         letter-spacing: 2px;
     }
 
     .header-text p {
-        font-size: 16px;   /* меньше шрифт */
+        font-size: 16px;   
         letter-spacing: 1px;
     }
 
-    /* Фоновая картинка */
     .asian-bg {
         position: absolute;
-        bottom: 0;        /* внизу */
+        bottom: 0;       
         left: 50%;
         transform: translateX(-50%);
-        width: 80%;       /* подогнано под экран */
+        width: 80%;       
         height: auto;
-        max-width: 600px; /* ограничение ширины */
+        max-width: 600px;
         object-fit: contain;
         z-index: 1;
         margin-top: 325px;
     }
 
-    /* Общие паддинги для хедера */
     .nav-container {
         padding: 10px 20px; 
     }
 
 
 
-    /* About Us адаптив */
     .about-us-content {
-        padding: 50px 20px; /* меньше отступы */
+        padding: 50px 20px; 
     }
 
     .about {
-        font-size: 36px; /* уменьшаем заголовок */
+        font-size: 36px; 
         margin-bottom: 40px;
         text-align: center;
     }
 
     .stats-container {
-        flex-direction: column; /* колонки становятся сверху вниз */
+        flex-direction: column;
         gap: 20px;
         align-items: center;
     }
@@ -727,14 +720,14 @@ footer {
     .raboti,
     .h-works,
     .projects {
-        padding: 20px 30px; /* уменьшаем внутренние отступы */
-        width: 80%;          /* чтобы не растягивались на всю ширину */
+        padding: 20px 30px; 
+        width: 80%;          
     }
 
     .y,
     .how,
     .h-projects {
-        font-size: 64px; /* уменьшаем цифры */
+        font-size: 64px; 
     }
 
     .opit,
@@ -743,21 +736,19 @@ footer {
         font-size: 16px;
     }
 
-
-    /* Works адаптив */
     
     .works-section {
-        height: 100vh; /* под размер экрана */
+        height: 100vh; 
         width: 100%;
         position: relative;
-        background-color: #111111; /* на случай, если изображение не полностью закроет фон */
+        background-color: #111111; 
         overflow: hidden;
     }
 
     .works-section img {
         width: 100%;
         height: 100%;
-        object-fit: cover; /* просто растягиваем и подгоняем, без смещения */
+        object-fit: cover; 
         position: absolute;
         top: 0;
         left: 0;
@@ -765,7 +756,7 @@ footer {
     }
 
     .section-container-works {
-        position: relative; /* поверх фона */
+        position: relative;
         z-index: 1;
         width: 90%;
         margin: 0 auto;
@@ -778,7 +769,7 @@ footer {
     }
 
     .works-text {
-        font-size: 36px; /* уменьшаем шрифт */
+        font-size: 36px; 
         text-align: center;
         color: #fff;
     }
@@ -790,8 +781,7 @@ footer {
     }
 
     .works-menu a {
-        font-size: 20px; /* меньше ссылки */
-        color: #ccc;
+        font-size: 20px;
     }
 
     .works-menu a:hover {
@@ -799,72 +789,69 @@ footer {
     }
 
         .reviews-text {
-        font-size: 36px; /* меньше шрифт */
-        text-align: center; /* центрируем текст */
-        margin: 40px 0; /* уменьшаем отступ сверху/снизу */
-        letter-spacing: 1px; /* чуть меньше расстояние между буквами */
+        font-size: 36px;
+        text-align: center;
+        margin: 40px 0;
+        letter-spacing: 1px; 
     }
 
-    /* Контейнер с отзывами */
     .reviews-container {
-        flex-direction: column; /* карточки друг под другом */
-        gap: 20px; /* расстояние между карточками */
-        margin: 80px 0; /* сокращаем отступ сверху/снизу */
-        align-items: center; /* центрируем карточки */
+        flex-direction: column; 
+        gap: 20px; 
+        margin: 80px 0; 
+        align-items: center; 
     }
 
-    /* Карточка отзыва */
     .review-card {
-        width: 90%; /* занимает почти всю ширину экрана */
-        max-width: 500px; /* ограничиваем максимальную ширину */
-        height: auto; /* адаптивная высота */
-        padding: 20px; /* уменьшаем внутренние отступы */
-        flex: none; /* сброс флексов */
+        width: 90%; 
+        max-width: 500px;
+        height: auto; 
+        padding: 20px; 
+        flex: none; 
     }
 
     .review-header img {
-        width: 50px; /* меньше аватар */
+        width: 50px; 
         height: 50px;
     }
 
     .review-header h3 {
-        font-size: 16px; /* меньше имя */
+        font-size: 16px; 
     }
 
     .stars {
-        font-size: 14px; /* меньше звездочки */
+        font-size: 14px; 
     }
 
     .review-text {
-        font-size: 14px; /* меньше текста */
+        font-size: 14px; 
     }
 
-    /* Кнопка оставить отзыв */
     .reviews-btn-wrapper {
         display: flex;
-        justify-content: center; /* центрируем кнопку */
+        justify-content: center; 
         margin-bottom: 40px;
     }
 
     .leave-review-btn {
-        padding: 12px 100px; /* уменьшаем размер */
+        padding: 12px 100px; 
         font-size: 16px;
     }
 
         .section-container-socials {
-        padding: 40px 20px 80px 20px; /* уменьшаем паддинги */
-        height: auto; /* высота адаптивная */
+        padding: 40px 20px 80px 20px; 
+        height: auto; 
         width: 100%;
     }
 
     .contact-us-text {
-        font-size: 36px; /* меньше заголовок */
+        font-size: 36px; 
         text-align: center;
         margin-bottom: 40px;
     }
 
     .contact-container {
-        flex-direction: column; /* форма под текстом, вертикально */
+        flex-direction: column; 
         align-items: center;
         width: 100%;
         height: auto;
@@ -872,30 +859,30 @@ footer {
     }
 
     .contact-form-container {
-        width: 90%; /* почти вся ширина экрана */
+        width: 90%; 
         max-width: 500px;
-        padding: 30px; /* уменьшаем паддинги */
+        padding: 30px; 
     }
 
     .form-title {
-        font-size: 16px; /* меньше заголовок формы */
+        font-size: 16px; 
     }
 
     .form-group {
-        flex-direction: column; /* поля под друг другом */
+        flex-direction: column; 
         gap: 15px;
     }
 
     .form-input {
-        width: 100%; /* на всю ширину контейнера */
-        padding: 10px 12px; /* меньше паддинг */
+        width: 100%; 
+        padding: 10px 12px; 
         font-size: 14px;
     }
 
     .submit-btn {
-        padding: 10px 40px; /* меньше кнопка */
+        padding: 10px 40px; 
         font-size: 14px;
-        align-self: center; /* центрируем */
+        align-self: center; 
     }
 
     .agreement-section {
@@ -922,7 +909,7 @@ footer {
     }
 
     .footer-brand {
-        text-align: left; /* лого и соцсети центрируем */
+        text-align: left; 
         margin-bottom: 30px;
     }
 
@@ -945,7 +932,6 @@ footer {
         height: 30px;
     }
 
-    /* Сетка футера в 2 колонки */
     .footer-container {
         padding: 60px 30px;
         margin: 0 auto;
@@ -982,10 +968,8 @@ footer {
 
 }
 
-/* Tablet: 768px */
 @media (max-width: 768px) {
 
-    /* Хедер */
     .logo {
         width: 40px;
         top: 15px;
@@ -1013,7 +997,6 @@ footer {
         margin-top: 425px;
     }
 
-    /* About Us */
     .about-us-content {
         padding: 40px 15px;
     }
@@ -1040,14 +1023,13 @@ footer {
         font-size: 14px;
     }
 
-    /* Works */
     .works-section {
-        height: auto; /* фон теперь однотонный */
+        height: auto;
         background-color: #111111;
     }
 
     .works-section img {
-        display: none; /* убрали фон */
+        display: none; 
     }
 
     .section-container-works {
@@ -1064,7 +1046,6 @@ footer {
         font-size: 18px;
     }
 
-    /* Reviews */
     .reviews-text {
         font-size: 28px;
         margin: 30px 0;
@@ -1097,7 +1078,6 @@ footer {
         font-size: 14px;
     }
 
-    /* Contact */
     .section-container-socials {
         padding: 30px 15px 60px 15px;
     }
@@ -1129,13 +1109,12 @@ footer {
         font-size: 10px;
     }
 
-    /* Footer */
     .footer-main-content {
         gap: 30px;
     }
 
     .footer-grid {
-        grid-template-columns: 1fr 1fr; /* две колонки */
+        grid-template-columns: 1fr 1fr;
         gap: 20px 30px;
     }
 
@@ -1149,7 +1128,6 @@ footer {
 }
 
 
-/* Mobile: 480px */
 @media (max-width: 480px) {
 
     .footer-container {

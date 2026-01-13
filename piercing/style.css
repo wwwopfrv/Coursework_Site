@@ -33,8 +33,8 @@ html, body {
 body {
     font-family: 'MRDIUMMedium';
     line-height: 35px;
-    color: #f5f5f5; /* чуть светлее, чтобы отличалось */
-    background-color: #1a1a1a; /* немного более холодный фон */
+    color: #f5f5f5; 
+    background-color: #1a1a1a; 
     max-width: 1920px;
     margin: 0 auto;
     padding: 160px 20px;
@@ -64,7 +64,7 @@ body {
 
 .work-card:hover {
     transform: scale(1.05);
-    box-shadow: 0 8px 30px rgba(245, 245, 245, 0.3); /* тень на hover */
+    box-shadow: 0 8px 30px rgba(245, 245, 245, 0.3); 
 }
 
 .work-photo {
@@ -74,7 +74,7 @@ body {
     align-items: center;
     justify-content: center;
     border-bottom: 1px solid #f5f5f5;
-    overflow: hidden; /* чтобы изображение не вылазило */
+    overflow: hidden; 
 }
 
 .work-photo img {
@@ -85,7 +85,7 @@ body {
 }
 
 .work-card:hover .work-photo img {
-    transform: scale(1.05); /* масштаб изображения на hover */
+    transform: scale(1.05); 
 }
 
 .work-info {
@@ -193,7 +193,6 @@ body {
     font-weight: 500;
 }
 
-/* --- Адаптивка --- */
 @media (max-width: 1024px) {
     .works-grid {
         grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
@@ -229,7 +228,7 @@ body {
 
 @media (max-width: 480px) {
     .works-grid {
-        grid-template-columns: 1fr; /* все в один столбец */
+        grid-template-columns: 1fr; 
         gap: 10px;
         max-width: 100%;
     }

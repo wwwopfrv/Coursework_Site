@@ -1,28 +1,30 @@
-/* =========================
-   FONTS
-========================= */
-
-@font-face { 
-    font-family: 'MRDIUMMedium'; 
-    src: url(fonts/medium/MEDIUMMedium.woff2) format('woff2'),
-         url(fonts/medium/MEDIUMMedium.woff) format('woff'); 
-    font-weight: normal; 
-    font-style: normal; 
-    font-display: swap; 
-} 
-
-@font-face { 
-    font-family: 'Montserrat'; 
-    src: url(fonts/monserrat/Montserrat-Thin.woff2) format('woff2'),
-         url(fonts/monserrat/Montserrat-Thin.woff) format('woff'); 
-    font-weight: normal; 
-    font-style: normal; 
-    font-display: swap; 
+@font-face {
+    font-family: 'MRDIUMMedium';
+    src: url(C:\Users\www\Documents\GitHub\Site\site2\fonts);
+    src: url('C:\Users\www\Documents\GitHub\Site\site2\fonts\medium') format('embedded-opentype'),
+        url(fonts/medium/MEDIUMMedium.woff2) format('woff2'),
+         url(fonts/medium/MEDIUMMedium.woff) format('woff'),
+         url(fonts/medium/demo.html) format('html'),
+         url(fonts/medium/stylesheet.css) format('css');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
 }
 
-/* =========================
-   RESET
-========================= */
+
+@font-face {
+    font-family: 'Montserrat';
+    src: url(C:\Users\www\Documents\GitHub\Site\site2\fonts);
+    src: url('C:\Users\www\Documents\GitHub\Site\site2\fonts\monserrat') format('embedded-opentype'),
+        url(fonts/monserrat/Montserrat-Thin.woff2) format('woff2'),
+         url(fonts/monserrat/Montserrat-Thin.woff) format('woff'),
+         url(fonts/monserrat/demo.html) format('html'),
+         url(fonts/monserrat/stylesheet.css) format('css');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
 
 * {
     margin: 0;
@@ -34,9 +36,6 @@ html, body {
     overflow-x: hidden;
 }
 
-/* =========================
-   BODY
-========================= */
 
 body {
     font-family: 'MRDIUMMedium';
@@ -45,12 +44,9 @@ body {
     background-color: #111111;
     max-width: 1200px;
     margin: 0 auto;
-    padding: 160px 20px; /* верхний отступ 60px */
+    padding: 160px 20px; 
 }
 
-/* =========================
-   HEADER
-========================= */
 
 .header {
     text-align: center;
@@ -96,10 +92,6 @@ h1 {
     transform: scale(1.05); 
 }
 
-/* =========================
-   SECTION / CATEGORIES
-========================= */
-
 .category-container {
     margin-bottom: 60px;
 }
@@ -110,10 +102,6 @@ h1 {
     margin-bottom: 30px;
     letter-spacing: 1px;
 }
-
-/* =========================
-   GRID / CARDS
-========================= */
 
 .masters-grid {
     display: grid;
@@ -126,17 +114,13 @@ h1 {
     background-color: #111111;
     display: flex;
     flex-direction: column;
-    overflow: hidden; /* обрезаем лишнее */
-    transition: box-shadow 0.3s ease; /* лёгкий эффект при наведении */
+    overflow: hidden; 
+    transition: box-shadow 0.3s ease; 
 }
 
 .master-card:hover {
     box-shadow: 0 0 20px rgba(255,255,255,0.3);
 }
-
-/* =========================
-   IMAGES
-========================= */
 
 .photo-placeholder {
     width: 100%;
@@ -152,16 +136,13 @@ h1 {
     height: 100%;
     object-fit: cover;
     display: block;
-    transition: transform 0.3s ease; /* плавное увеличение */
+    transition: transform 0.3s ease;
 }
 
 .master-card:hover .photo-placeholder img {
-    transform: scale(1.05); /* увеличиваем только картинку */
+    transform: scale(1.05); 
 }
 
-/* =========================
-   TEXT BLOCKS
-========================= */
 
 .master-info {
     padding: 20px;
@@ -222,9 +203,6 @@ h1 {
     color: #ffffff;
 }
 
-/* =========================
-   FOOTER
-========================= */
 
 .footer {
     text-align: center;
@@ -236,11 +214,7 @@ h1 {
     font-weight: 500;
 }
 
-/* =========================
-   ADAPTIVE
-========================= */
 
-/* ---- 1024px ---- */
 @media (max-width: 1024px) {
     body {
         padding: 60px 30px 20px 30px;
@@ -268,7 +242,6 @@ h1 {
     }
 }
 
-/* ---- 768px ---- */
 @media (max-width: 768px) {
     body {
         padding: 60px 20px 20px 20px;
@@ -316,7 +289,6 @@ h1 {
     }
 }
 
-/* ---- 480px ---- */
 @media (max-width: 480px) {
     body {
         padding: 60px 15px 20px 15px;

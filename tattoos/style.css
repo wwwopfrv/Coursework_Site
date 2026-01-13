@@ -47,15 +47,14 @@ body {
 
 .works-grid {
     display: grid;
-    grid-template-columns: repeat(3, 1fr); /* 3 колонки на десктопе */
+    grid-template-columns: repeat(3, 1fr); 
     gap: 30px;
     margin-top: 30px;
     margin-bottom: 30px;
-
-    max-width: 1200px; /* ограничение ширины всей сетки */
-    margin-left: auto; /* центрирование */
-    margin-right: auto; /* центрирование */
-    justify-items: center; /* центрируем карточки в колонках */
+    max-width: 1200px; 
+    margin-left: auto; 
+    margin-right: auto; 
+    justify-items: center; 
 }
 
 .work-card {
@@ -85,13 +84,13 @@ body {
     border-bottom: 1px solid #ffffff;
     font-size: 14px;
     color: #bebebe;
-    overflow: hidden; /* важно для анимации img */
+    overflow: hidden;
 }
 
 .work-photo img {
     width: 100%;
     height: 100%;
-    object-fit: cover; /* сохранение пропорций */
+    object-fit: cover; 
     transition: transform 0.3s ease;
 }
 
@@ -158,7 +157,7 @@ body {
     justify-content: center;
     gap: 30px;
     margin-top: 20px;
-    max-width: none; /* убираем ограничение ширины, чтобы кнопки растягивались */
+    max-width: none; 
     flex-wrap: wrap;
 }
 
@@ -172,7 +171,7 @@ body {
     border: 1px solid #ffffff;
     transition: all 0.3s ease;
     background-color: #111111;
-    max-width: none; /* убираем ограничение */
+    max-width: none; 
 }
 
 .nav-link:hover {
@@ -230,11 +229,11 @@ body {
 
 @media (max-width: 480px) {
     .works-grid {
-        grid-template-columns: 1fr; /* одна колонка */
-        gap: 10px; /* расстояние между карточками */
-        max-width: 100%; /* чтобы не было ограничения */
-        margin: 0 auto; /* центрируем */
-        justify-items: center; /* карточки по центру */
+        grid-template-columns: 1fr;
+        gap: 10px;
+        max-width: 100%; 
+        margin: 0 auto; 
+        justify-items: center; 
     }
 
     body {
@@ -250,7 +249,7 @@ body {
     }
 
     .work-photo {
-        height: 200px; /* меньше высота картинок */
+        height: 200px;
     }
 
     .work-name {
@@ -262,7 +261,7 @@ body {
     }
 
     .nav-link {
-        padding: 8px 10px; /* уменьшаем кнопки */
+        padding: 8px 10px;
         font-size: 14px;
     }
 }

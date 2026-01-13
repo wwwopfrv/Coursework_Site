@@ -64,7 +64,7 @@ body {
 
 .work-card:hover {
     transform: scale(1.05);
-    box-shadow: 0 8px 30px rgba(255, 255, 255, 0.3); /* тень на hover */
+    box-shadow: 0 8px 30px rgba(255, 255, 255, 0.3); 
 }
 
 .work-photo {
@@ -74,7 +74,7 @@ body {
     align-items: center;
     justify-content: center;
     border-bottom: 1px solid #ffffff;
-    overflow: hidden; /* чтобы изображение не вылазило за границы */
+    overflow: hidden; 
 }
 
 .work-photo img {
@@ -85,7 +85,7 @@ body {
 }
 
 .work-card:hover .work-photo img {
-    transform: scale(1.05); /* масштаб изображения на hover */
+    transform: scale(1.05);
 }
 
 .work-info {
@@ -163,7 +163,7 @@ body {
 
 .nav-link:hover {
     background-color: #ffffff;
-    color: #000000;
+    color: #111111;
     transform: scale(1.05);
 }
 
@@ -193,7 +193,6 @@ body {
     font-weight: 500;
 }
 
-/* --- Адаптивка --- */
 @media (max-width: 1024px) {
     .works-grid {
         grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
@@ -229,7 +228,7 @@ body {
 
 @media (max-width: 480px) {
     .works-grid {
-        grid-template-columns: 1fr; /* всё в один столбец */
+        grid-template-columns: 1fr; 
         gap: 10px;
         max-width: 100%;
     }
